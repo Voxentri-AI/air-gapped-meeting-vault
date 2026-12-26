@@ -6,7 +6,7 @@ Turn meeting recordings into text, decisions and tasks, on your own server.
 
 <img src="demo.gif" width="480" alt="Demo: a board meeting recording becomes text, a list of decisions and a task list">
 
-[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
+[Download this video with sound (MP4, about 2 MB)](https://github.com/Voxentri-AI/air-gapped-meeting-vault/raw/main/demo.mp4)
 
 "Air-gapped" means it works without any internet connection.
 
