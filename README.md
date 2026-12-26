@@ -6,7 +6,7 @@ Turn meeting recordings into text, decisions and tasks, on your own server.
 
 <img src="demo.gif" width="480" alt="Demo: a board meeting recording becomes text, a list of decisions and a task list">
 
-[Watch the same video with sound](demo.mp4)
+[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
 
 "Air-gapped" means it works without any internet connection.
 
